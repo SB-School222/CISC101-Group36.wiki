@@ -1,6 +1,4 @@
-Welcome to the CISC101-Group36 wiki!
-
-Here is the Build Prompt we used 
+Here is the Build Prompt we used:
 
 App title: StockWise
 
